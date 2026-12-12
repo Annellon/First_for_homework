@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.pyc
+
+# Файлы, которые создаются при запуске заданий
+Numbers.txt
+NewBooks.csv
+books.db
+global_earthquakes.html
